@@ -1,0 +1,309 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ Năng lực Nhà máy — VietTropix OEM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4944943117c76036===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'apricot-cream': '#FFF8E1',
+        'mango-amber': '#FFC107',
+        'moss-green': '#8BC34A',
+        'warm-earth': '#795548',
+        'surface': '#FFF8E1',
+        'on-surface': '#221B0A',
+        'on-surface-muted': '#4F4632',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFFBFF',
+        'surface-container': '#F8F1DA',
+        'surface-container-high': '#F0E1C6',
+        'primary': '#FFC107',
+        'on-primary': '#261A00',
+        'primary-container': '#FFDF9E',
+        'on-primary-container': '#3F2E00',
+        'secondary': '#8BC34A',
+        'on-secondary': '#0F2000',
+        'secondary-container': '#D2FF9D',
+        'on-secondary-container': '#1E3700',
+        'secondary-dark': '#3E6A00',
+        'on-secondary-dark': '#FFFFFF',
+        'tertiary': '#795548',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE7',
+        'on-tertiary-container': '#2E150B',
+        'outline': '#827660',
+        'outline-variant': '#D4C5AB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Desktop Header -->
+  <header class="sticky top-0 z-30 border-b border-outline-variant bg-surface">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../home-desktop/TrangChuOEM.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded-md bg-primary flex items-center justify-center border border-outline-variant">
+          <span class="material-symbols-outlined text-on-primary text-headline-md" aria-hidden="true">eco</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">VietTropix OEM</span>
+          <span class="font-body text-label-sm text-on-surface-muted" data-design-text-token="label-sm">DRIED FRUITS FACTORY</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home-desktop/TrangChuOEM.html" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Trang chủ</a>
+        <a href="../catalog-desktop/DanhMucSanPhamB2B.html" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Sản phẩm B2B</a>
+        <a href="../factory-desktop/HoSoNangLucNhaMay.html" class="font-body text-label-lg text-on-surface border-b-2 border-primary pb-1" data-design-text-token="label-lg">Năng lực Nhà máy</a>
+        <a href="../oem-contact-desktop/BaoBiOEMVaBaoGia.html" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Bao bì OEM</a>
+        <a href="../product-detail-desktop/ChiTietSanPhamB2B.html" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Spec &amp; RFQ</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div role="group" aria-label="Ngôn ngữ / Language" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-lowest p-0.5">
+          <button type="button" onclick="setLang(&#39;vi&#39;)" data-lang-btn="vi" class="rounded-full bg-tertiary text-on-tertiary px-2.5 py-1 font-body text-label-sm transition-colors duration-state-change">VI</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="rounded-full text-on-surface-muted hover:text-on-surface px-2.5 py-1 font-body text-label-sm transition-colors duration-state-change">EN</button>
+        </div>
+        <a href="../oem-contact-desktop/BaoBiOEMVaBaoGia.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-5 py-2.5 font-body text-label-lg transition-colors duration-state-change hover:bg-primary-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">request_quote</span>
+          <span data-design-text-token="label-lg">Gửi RFQ Ngay</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+    <!-- Factory Hero Banner -->
+    <section class="grid grid-cols-12 gap-gutter-xl items-center rounded-xl border border-outline-variant bg-surface-container-lowest p-gutter-xl">
+      <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-md">
+        <span class="font-body text-label-sm text-secondary-dark uppercase tracking-wider" data-design-text-token="label-sm">HỒ SƠ NĂNG LỰC NHÀ MÁY (FACTORY AUDIT PROFILE)</span>
+        <h1 class="font-headline text-display-md text-on-surface text-balance" data-design-text-token="display-md">Quy mô Công nghiệp &amp; An toàn Thực phẩm Quốc tế</h1>
+        <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-design-text-token="body-lg">
+          Vận hành theo tiêu chuẩn phòng sạch khép kín một chiều tại Khu Công nghiệp Long Hậu, đảm bảo nguồn cung ổn định quanh năm cho các chuỗi bán lẻ và nhà nhập khẩu toàn cầu.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+          <a href="../oem-contact-desktop/BaoBiOEMVaBaoGia.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-primary-container">
+            <span data-design-text-token="label-lg">Đặt Lịch Virtual Factory Audit</span>
+          </a>
+          <button type="button" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">picture_as_pdf</span>
+            <span data-design-text-token="label-lg">Tải Company Profile (PDF)</span>
+          </button>
+        </div>
+      </div>
+      <div class="col-span-12 lg:col-span-6">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrACmayiNa7LwZYV8h_53W5RvUaXWGC3uMhJhs09MgzB6ekJM7Pcx8ViX4vtyOeS3QjBgz6I-66NqY14RMoMtx9OofJGO9syVHT_goHURwJEMq5FE4xAH5p5egElVGX9u3zbL0ugQg-GKKt0rCmmhGxRvWZ9I9i7WMukc3rberH1H1MQm22Zdp_jW2S-hYvpcgTawufgCjOWx7T48nbnZh9TyTTk_AeuPY18QfZhr97cAFkOGWvyPnGaY3w_fDXtzjXK" alt="Dây chuyền sản xuất trái cây sấy đạt chuẩn BRCGS tại nhà máy VietTropix" class="w-full h-80 object-cover rounded-lg border border-outline-variant" data-stitch-original-src="6b37a29ba586d1d8===../../images/factory_production_line.jpg">
+      </div>
+    </section>
+
+    <!-- 4 Scale Metrics -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+      <div class="rounded-xl border border-outline-variant bg-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+        <span class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">12,500 m²</span>
+        <span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Diện tích Nhà xưởng</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Quy trình khép kín 1 chiều, kiểm soát nhiệt &amp; ẩm</span>
+      </div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+        <span class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">450 Tấn</span>
+        <span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Công suất / Tháng</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">8 dây chuyền sấy thăng hoa, sấy dẻo &amp; chân không</span>
+      </div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+        <span class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">1,800 ha</span>
+        <span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Vùng Nguyên liệu Liên kết</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Truy xuất nguồn gốc VietGAP / GlobalGAP</span>
+      </div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+        <span class="font-headline text-display-md text-on-surface tabular-nums" data-design-text-token="display-md">98.5%</span>
+        <span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Giao hàng Đúng hạn (OTIF)</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Kho lạnh 3,000 tấn dự trữ nguyên liệu quanh năm</span>
+      </div>
+    </section>
+
+    <!-- Certifications Grid -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-sm text-secondary-dark uppercase tracking-wider" data-design-text-token="label-sm">CHỨNG NHẬN VỆ SINH AN TOÀN THỰC PHẨM</span>
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Hệ thống Chứng chỉ Quốc tế Đầy đủ cho Thông quan</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">BRCGS Food Safety (Grade A)</h3>
+            <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Tiêu chuẩn toàn cầu bắt buộc để đưa hàng vào hệ thống siêu thị Châu Âu và Anh Quốc.</p>
+          </div>
+        </div>
+        <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">policy</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">FDA &amp; FSVP Hoa Kỳ</h3>
+            <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Đăng ký mã số FDA hợp lệ, hỗ trợ hồ sơ kiểm soát nhà cung cấp nước ngoài (FSVP).</p>
+          </div>
+        </div>
+        <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">workspace_premium</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">ISO 22000 • HACCP • HALAL</h3>
+            <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Kiểm soát mối nguy sinh học, hóa học, kim loại bằng máy dò X-Ray và máy dò kim loại tự động.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Desktop Footer -->
+  <footer class="border-t border-outline-variant bg-surface-container mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-4 gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">VietTropix OEM</span>
+        <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">
+          Nhà máy sản xuất &amp; gia công trái cây sấy xuất khẩu chuẩn BRCGS, HACCP, FDA tại Long An, Việt Nam.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">Danh mục B2B</span>
+        <a href="../catalog-desktop/DanhMucSanPhamB2B.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Trái cây Sấy Thăng Hoa</a>
+        <a href="../catalog-desktop/DanhMucSanPhamB2B.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Trái cây Sấy Dẻo</a>
+        <a href="../catalog-desktop/DanhMucSanPhamB2B.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Rau củ Sấy Chân Không</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">Hồ sơ &amp; Gia công</span>
+        <a href="../factory-desktop/HoSoNangLucNhaMay.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Năng lực Nhà máy</a>
+        <a href="../oem-contact-desktop/BaoBiOEMVaBaoGia.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Giải pháp Bao bì OEM</a>
+        <a href="../product-detail-desktop/ChiTietSanPhamB2B.html" class="font-body text-body-md text-on-surface-muted hover:text-on-surface" data-design-text-token="body-md">Thông số &amp; HS Code</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">Phòng Xuất khẩu</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">export@viettropix-oem.vn</span>
+        <span class="font-body text-body-md text-on-surface-muted tabular-nums" data-design-text-token="body-md">+84 28 3890 4512</span>
+        <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Cảng xuất: Cát Lái / Cái Mép</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var dict = {
+        "Trang chủ": "Home",
+        "Sản phẩm B2B": "B2B Catalog",
+        "Năng lực Nhà máy": "Factory Profile",
+        "Bao bì OEM": "OEM Packaging",
+        "Spec & RFQ": "Spec & RFQ",
+        "Gửi RFQ Ngay": "Request RFQ",
+        "HỒ SƠ NĂNG LỰC NHÀ MÁY (FACTORY AUDIT PROFILE)": "FACTORY CAPABILITY & AUDIT PROFILE",
+        "Quy mô Công nghiệp & An toàn Thực phẩm Quốc tế": "Industrial Scale & International Food Safety",
+        "Vận hành theo tiêu chuẩn phòng sạch khép kín một chiều tại Khu Công nghiệp Long Hậu, đảm bảo nguồn cung ổn định quanh năm cho các chuỗi bán lẻ và nhà nhập khẩu toàn cầu.": "Operating a one-way closed cleanroom facility in Long Hau Industrial Park, ensuring year-round supply stability for global retail chains and importers.",
+        "Đặt Lịch Virtual Factory Audit": "Book Virtual Factory Audit",
+        "Tải Company Profile (PDF)": "Download Company Profile (PDF)",
+        "Diện tích Nhà xưởng": "Factory Area",
+        "450 Tấn": "450 MT",
+        "Công suất / Tháng": "Monthly Capacity",
+        "Vùng Nguyên liệu Liên kết": "Contracted Farms",
+        "Giao hàng Đúng hạn (OTIF)": "On-Time Delivery (OTIF)",
+        "CHỨNG NHẬN VỆ SINH AN TOÀN THỰC PHẨM": "FOOD SAFETY & EXPORT CERTIFICATIONS",
+        "Hệ thống Chứng chỉ Quốc tế Đầy đủ cho Thông quan": "Full International Certifications for Customs Clearance",
+        "Tiêu chuẩn toàn cầu bắt buộc để đưa hàng vào hệ thống siêu thị Châu Âu và Anh Quốc.": "Global benchmark required for European and UK supermarket retail entry.",
+        "Đăng ký mã số FDA hợp lệ, hỗ trợ hồ sơ kiểm soát nhà cung cấp nước ngoài (FSVP).": "Valid FDA facility registration with full Foreign Supplier Verification Program (FSVP) support.",
+        "Kiểm soát mối nguy sinh học, hóa học, kim loại bằng máy dò X-Ray và máy dò kim loại tự động.": "Hazard control backed by inline X-Ray and metal detection on every packaging line.",
+        "Danh mục B2B": "B2B Products",
+        "Hồ sơ & Gia công": "Factory & OEM",
+        "Phòng Xuất khẩu": "Export Desk",
+        "Cảng xuất: Cát Lái / Cái Mép": "Loading Port: Cat Lai / Cai Mep"
+      };
+      var rev = {};
+      Object.keys(dict).forEach(function (k) { rev[dict[k]] = k; });
+      window.setLang = function (lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-design-text-token]').forEach(function (el) {
+          var txt = el.textContent.trim().replace(/\s+/g, ' ');
+          if (lang === 'en' && dict[txt]) { el.textContent = dict[txt]; }
+          else if (lang === 'vi' && rev[txt]) { el.textContent = rev[txt]; }
+        });
+        document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+          var active = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-tertiary', active);
+          btn.classList.toggle('text-on-tertiary', active);
+          btn.classList.toggle('text-on-surface-muted', !active);
+        });
+        try { localStorage.setItem('vt_lang', lang); } catch (e) {}
+      };
+      try {
+        var saved = localStorage.getItem('vt_lang');
+        if (saved === 'en') { window.setLang('en'); }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
